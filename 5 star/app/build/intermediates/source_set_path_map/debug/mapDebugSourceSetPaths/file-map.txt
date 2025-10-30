@@ -1,0 +1,34 @@
+com.example.fivestar.app-jetified-emoji2-views-helper-1.2.0-0 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\00c7386abf24afded8887c1ba2c56489\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.example.fivestar.app-lifecycle-viewmodel-2.6.1-1 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\054cb406de75174d682a7d9f1a67cea4\transformed\lifecycle-viewmodel-2.6.1\res
+com.example.fivestar.app-coordinatorlayout-1.1.0-2 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\09d0079919edad35e62e39e87c8f1297\transformed\coordinatorlayout-1.1.0\res
+com.example.fivestar.app-appcompat-1.6.1-3 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\0b1443f31c14a6ce6d3166c76fe65278\transformed\appcompat-1.6.1\res
+com.example.fivestar.app-jetified-lifecycle-process-2.6.1-4 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\0f32d010510343e7a324cc42f26a6f93\transformed\jetified-lifecycle-process-2.6.1\res
+com.example.fivestar.app-transition-1.2.0-5 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\22cd10699da9b04e03cb200eae03bd75\transformed\transition-1.2.0\res
+com.example.fivestar.app-lifecycle-livedata-core-2.6.1-6 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\4395fb9ad527e734be99d88ba9733063\transformed\lifecycle-livedata-core-2.6.1\res
+com.example.fivestar.app-jetified-profileinstaller-1.3.0-7 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\4649c8f92835a74a29bbaf5c26f0e2fd\transformed\jetified-profileinstaller-1.3.0\res
+com.example.fivestar.app-constraintlayout-2.1.4-8 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\4bb224df874e239f217a3e885d65fca3\transformed\constraintlayout-2.1.4\res
+com.example.fivestar.app-jetified-emoji2-1.2.0-9 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\4c95ff87f1ee0b15859d033a67c98a2c\transformed\jetified-emoji2-1.2.0\res
+com.example.fivestar.app-drawerlayout-1.1.1-10 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\6a716b37c4c1d72fa9124bee41754a34\transformed\drawerlayout-1.1.1\res
+com.example.fivestar.app-fragment-1.5.1-11 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\8badcccfc4628bdc29765ea4af562e90\transformed\fragment-1.5.1\res
+com.example.fivestar.app-jetified-core-ktx-1.12.0-12 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\91a8c2047e6ca06788b34f33cfd8c92b\transformed\jetified-core-ktx-1.12.0\res
+com.example.fivestar.app-core-runtime-2.2.0-13 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\9febc29a8bdb06d7ed555343600bd565\transformed\core-runtime-2.2.0\res
+com.example.fivestar.app-jetified-viewpager2-1.0.0-14 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\adfe235913ec91650a94811a13996458\transformed\jetified-viewpager2-1.0.0\res
+com.example.fivestar.app-jetified-activity-1.8.0-15 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\b4da92f501d2bf763af25bfa2ca44eb3\transformed\jetified-activity-1.8.0\res
+com.example.fivestar.app-jetified-savedstate-1.2.1-16 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\b7b50ce94ba78325e0dae949d47bcffd\transformed\jetified-savedstate-1.2.1\res
+com.example.fivestar.app-jetified-startup-runtime-1.1.1-17 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\b84327272028e66a4f43b30923b8a004\transformed\jetified-startup-runtime-1.1.1\res
+com.example.fivestar.app-recyclerview-1.1.0-18 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\bef7698ac2ca990f16ad57234c84a879\transformed\recyclerview-1.1.0\res
+com.example.fivestar.app-lifecycle-runtime-2.6.1-19 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\c09cdcf648673c52a34963183ac9e764\transformed\lifecycle-runtime-2.6.1\res
+com.example.fivestar.app-jetified-annotation-experimental-1.3.0-20 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\ca16216a4f82ccd2f5e39b03389bd3fe\transformed\jetified-annotation-experimental-1.3.0\res
+com.example.fivestar.app-lifecycle-livedata-2.6.1-21 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\d04893c0ec92ad8c63f355d9f3b17629\transformed\lifecycle-livedata-2.6.1\res
+com.example.fivestar.app-core-1.12.0-22 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\d1d98ff13ff5aaba607a43d46e298026\transformed\core-1.12.0\res
+com.example.fivestar.app-cardview-1.0.0-23 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\d2dbc53bca6394a00db2c637af74906c\transformed\cardview-1.0.0\res
+com.example.fivestar.app-jetified-appcompat-resources-1.6.1-24 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\f3cd8d0a91ba1465657ce689e80d5812\transformed\jetified-appcompat-resources-1.6.1\res
+com.example.fivestar.app-jetified-lifecycle-viewmodel-savedstate-2.6.1-25 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\f56c045ed29fd12dc3e2225184527a91\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\res
+com.example.fivestar.app-material-1.11.0-26 C:\Users\Me\.gradle\caches\9.0-milestone-1\transforms\f674809c597ad800ff39827c69191238\transformed\material-1.11.0\res
+com.example.fivestar.app-pngs-27 C:\Users\Me\StudioProjects\5 star\app\build\generated\res\pngs\debug
+com.example.fivestar.app-resValues-28 C:\Users\Me\StudioProjects\5 star\app\build\generated\res\resValues\debug
+com.example.fivestar.app-packageDebugResources-29 C:\Users\Me\StudioProjects\5 star\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.fivestar.app-packageDebugResources-30 C:\Users\Me\StudioProjects\5 star\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.fivestar.app-debug-31 C:\Users\Me\StudioProjects\5 star\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.fivestar.app-debug-32 C:\Users\Me\StudioProjects\5 star\app\src\debug\res
+com.example.fivestar.app-main-33 C:\Users\Me\StudioProjects\5 star\app\src\main\res
